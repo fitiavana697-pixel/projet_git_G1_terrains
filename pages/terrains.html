@@ -1,37 +1,35 @@
 
+
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>TeraPlus - Terrains</title>
+    <title>TeraPlus - Nos Terrains</title>
 
-    <!-- Fichiers CSS -->
     <link rel="stylesheet" href="../css/nav.css">
-    <link rel="stylesheet" href="../css/acceuil.css">
+    <link rel="stylesheet" href="../css/terrains.css">
     <link rel="stylesheet" href="../css/footer.css">
     <link rel="stylesheet" href="../font/css/all.css">
 
 </head>
+
 <body>
 
-<!-- NAVBAR -->
+<!-- NAVIGATION -->
 <nav class="navbar">
 
-    <!-- LOGO -->
     <a href="../index.html" class="logo">
-
         <img src="../images/logo.png" alt="Logo TeraPlus">
 
         <div class="logo-texte">
             <h2>TeraPlus</h2>
             <p>Terrains & Immobilier</p>
         </div>
-
     </a>
 
-    <!-- MENU DE NAVIGATION -->
     <ul class="nav-links">
 
         <li>
@@ -49,14 +47,14 @@
         </li>
 
         <li>
-            <a href="client.html">
+            <a href="clients.html">
                 <i class="fas fa-user"></i>
                 Clients
             </a>
         </li>
 
         <li>
-            <a href="reservations.html">
+            <a href="reservation.html">
                 <i class="fas fa-calendar-check"></i>
                 Réservations
             </a>
@@ -70,7 +68,7 @@
         </li>
 
         <li>
-            <a href="ventes.html">
+            <a href="vente.html">
                 <i class="fas fa-house"></i>
                 Ventes
             </a>
@@ -78,15 +76,184 @@
 
     </ul>
 
-    <!-- BOUTON CONNEXION -->
     <a href="#" class="connexion">
-
         <i class="fas fa-user"></i>
         Connexion
-
     </a>
 
 </nav>
+
+
+<main>
+
+    <!-- BANNIERE -->
+    <section class="terrains-hero">
+
+        <div class="terrains-hero-contenu">
+
+            <h1>Nos Terrains</h1>
+
+            <p>
+                Découvrez notre sélection de terrains
+                à Madagascar.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- RECHERCHE -->
+    <section class="recherche">
+
+        <div class="filtre">
+
+            <i class="fas fa-map-marker-alt"></i>
+
+            <select>
+                <option value="">Toutes les régions</option>
+                <option>Analamanga</option>
+                <option>Atsinanana</option>
+                <option>Haute Matsiatra</option>
+                <option>Boeny</option>
+            </select>
+
+        </div>
+
+
+        <div class="filtre">
+
+            <i class="fas fa-th-large"></i>
+
+            <select>
+                <option value="">Toutes les superficies</option>
+                <option>Moins de 500 m²</option>
+                <option>500 à 1 000 m²</option>
+                <option>Plus de 1 000 m²</option>
+            </select>
+
+        </div>
+
+
+        <button class="btn-recherche">
+            <i class="fas fa-search"></i>
+            Rechercher
+        </button>
+
+    </section>
+
+
+    <!-- LISTE DES TERRAINS -->
+    <section class="liste-terrains">
+
+        <!-- TERRAIN 1 -->
+        <article class="carte-terrain">
+
+            <div class="terrain-image">
+                <img src="../images/terrain.jpg"
+                     alt="Terrain à Antananarivo">
+
+                <span class="statut">À vendre</span>
+            </div>
+
+            <div class="terrain-info">
+
+                <h3>
+                    <i class="fas fa-map-marker-alt"></i>
+                    Antananarivo
+                </h3>
+
+                <p>
+                    <i class="fas fa-ruler-combined"></i>
+                    500 m²
+                </p>
+
+                <h2>100 000 000 Ar</h2>
+
+                <a href="#" class="btn-details">
+                    Voir détails
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- TERRAIN 2 -->
+        <article class="carte-terrain">
+
+            <div class="terrain-image">
+                <img src="../images/terrain.jpg"
+                     alt="Terrain à Toamasina">
+
+                <span class="statut">À vendre</span>
+            </div>
+
+            <div class="terrain-info">
+
+                <h3>
+                    <i class="fas fa-map-marker-alt"></i>
+                    Toamasina
+                </h3>
+
+                <p>
+                    <i class="fas fa-ruler-combined"></i>
+                    800 m²
+                </p>
+
+                <h2>150 000 000 Ar</h2>
+
+                <a href="#" class="btn-details">
+                    Voir détails
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- TERRAIN 3 -->
+        <article class="carte-terrain">
+
+            <div class="terrain-image">
+                <img src="../images/terrain.jpg"
+                     alt="Terrain à Fianarantsoa">
+
+                <span class="statut">À vendre</span>
+            </div>
+
+            <div class="terrain-info">
+
+                <h3>
+                    <i class="fas fa-map-marker-alt"></i>
+                    Fianarantsoa
+                </h3>
+
+                <p>
+                    <i class="fas fa-ruler-combined"></i>
+                    1 000 m²
+                </p>
+
+                <h2>200 000 000 Ar</h2>
+
+                <a href="#" class="btn-details">
+                    Voir détails
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+    </section>
+
+</main>
+
+
+</html>
+
 
 </body>
 </html>
