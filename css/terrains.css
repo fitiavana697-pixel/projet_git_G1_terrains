@@ -1,5 +1,4 @@
 
-/* GENERAL */
 * {
     box-sizing: border-box;
 }
@@ -24,7 +23,7 @@ body {
         linear-gradient(90deg,
         rgba(0, 35, 25, 0.8),
         rgba(0, 0, 0, 0.05)),
-        url("../images/terrain.jpg");
+        url("../images/lanitra.jpg");
 
     background-size: cover;
     background-position: center;

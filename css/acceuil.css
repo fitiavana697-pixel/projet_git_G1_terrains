@@ -1,230 +1,331 @@
-/*
- _______       _            _     _          ______        _                 _ 
-(_______)     (_)       _  (_)   | |        (____  \      (_)               | |
- _______  ____ _  ___ _| |_ _  __| |_____    ____)  ) ____ _ _____ ____   __| |
-|  ___  |/ ___) |/___|_   _) |/ _  | ___ |  |  __  ( / ___) (____ |  _ \ / _  |
-| |   | | |   | |___ | | |_| ( (_| | ____|  | |__)  ) |   | / ___ | | | ( (_| |
-|_|   |_|_|   |_(___/   \__)_|\____|_____)  |______/|_|   |_\_____|_| |_|\____|
-    
-Auteur: Manantenasoa(manantenasoa.pro@gmail.com) 
-acceuil.css(Ɔ) 2026
-Description : 
-/* GENERAL */
+
 * {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
 body {
-    margin: 0;
     font-family: Arial, sans-serif;
-    color: #082d70;
-    background: #f5f8ff;
+    color: #17345d;
+    background-color: #ffffff;
 }
 
-a {
-    text-decoration: none;
-}
 
-/* HERO */
+/* =================================
+   SECTION ACCUEIL (HERO)
+================================= */
+
 .hero {
-    min-height: 225px;
+    min-height: 360px;
+
     display: flex;
     align-items: center;
-    padding: 35px;
-    background:
-        linear-gradient(90deg,
-        rgba(255,255,255,0.96),
-        rgba(255,255,255,0.15)),
-        url("../images/terrain.jpg");
+
+    padding: 40px 35px;
+
+    /* IMAGE EN ARRIERE-PLAN */
+    background-image:
+        linear-gradient(
+            to right,
+            rgba(255, 255, 255, 0.90) 0%,
+            rgba(255, 255, 255, 0.70) 40%,
+            rgba(255, 255, 255, 0.05) 100%
+        ),
+        url("../images/tokotany.jpg");
 
     background-size: cover;
     background-position: center;
-    border-radius: 0 0 8px 8px;
+    background-repeat: no-repeat;
 }
+
+
+/* CONTENU DU HERO */
 
 .hero-contenu {
-    max-width: 470px;
+    max-width: 500px;
 }
 
-.hero h1 {
-    font-size: 34px;
-    line-height: 1.12;
-    margin: 0 0 12px;
-    color: #082d70;
+.hero-contenu h1 {
+    font-size: 36px;
+    line-height: 1.15;
+
+    color: #17345d;
+
+    margin-bottom: 15px;
 }
 
-.hero p {
+.hero-contenu p {
     font-size: 15px;
     line-height: 1.5;
-    margin-bottom: 18px;
+
+    color: #17345d;
+
+    margin-bottom: 20px;
 }
+
+
+/* =================================
+   BOUTONS DE LA SECTION ACCUEIL
+================================= */
 
 .hero-boutons {
     display: flex;
+    align-items: center;
     gap: 12px;
+
     flex-wrap: wrap;
 }
 
 .btn-principal,
-.btn-secondaire,
-.btn-apropos {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 11px 20px;
-    border-radius: 25px;
-    font-size: 13px;
+.btn-secondaire {
+    display: inline-block;
+
+    text-decoration: none;
+
+    padding: 12px 25px;
+
+    border-radius: 30px;
+
+    font-size: 14px;
     font-weight: bold;
+
+    transition: 0.3s;
 }
 
 .btn-principal {
-    background: #0751bd;
+    background-color: #0759b5;
     color: white;
+
+    border: 1px solid #0759b5;
+}
+
+.btn-principal:hover {
+    background-color: #063f80;
 }
 
 .btn-secondaire {
-    background: white;
-    color: #0751bd;
-    border: 1px solid #0751bd;
+    background-color: white;
+    color: #0759b5;
+
+    border: 1px solid #0759b5;
 }
 
-/* AVANTAGES */
+.btn-secondaire:hover {
+    background-color: #0759b5;
+    color: white;
+}
+
+
+/* =================================
+   SECTION NOS AVANTAGES
+================================= */
+
 .avantages {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 12px;
-    padding: 15px 22px;
+    display: flex;
+
+    justify-content: space-around;
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 30px 35px;
+
+    background-color: #f3f7fc;
+
+    flex-wrap: wrap;
 }
 
 .avantage {
     display: flex;
     align-items: center;
+
     gap: 15px;
-    background: #eaf1fc;
-    padding: 15px;
-    border-radius: 12px;
 }
 
-.avantage > i {
+.avantage i {
     font-size: 30px;
-    color: #0751bd;
+    color: #0759b5;
 }
 
 .avantage h3 {
-    font-size: 14px;
-    margin: 0 0 5px;
+    font-size: 17px;
+    color: #17345d;
+
+    margin-bottom: 5px;
 }
 
 .avantage p {
-    font-size: 12px;
-    margin: 0;
+    font-size: 13px;
     line-height: 1.4;
+
+    color: #666666;
 }
 
-/* A PROPOS */
+
+/* =================================
+   SECTION A PROPOS
+================================= */
+
 .apropos {
-    display: grid;
-    grid-template-columns: 1fr 1.1fr;
+    display: flex;
     align-items: center;
-    gap: 25px;
-    padding: 0 22px 15px;
+
+    gap: 35px;
+
+    padding: 45px 35px;
+}
+
+
+/* IMAGE */
+
+.apropos-image {
+    flex: 1;
 }
 
 .apropos-image img {
     width: 100%;
-    height: 160px;
+    height: 260px;
+
     object-fit: cover;
-    border-radius: 12px;
+
+    border-radius: 10px;
+}
+
+
+/* TEXTE */
+
+.apropos-contenu {
+    flex: 1;
 }
 
 .apropos-contenu h2 {
-    font-size: 23px;
-    margin: 0 0 10px;
+    font-size: 27px;
+    color: #17345d;
+
+    margin-bottom: 15px;
 }
 
 .apropos-contenu p {
-    font-size: 13px;
-    line-height: 1.6;
-    margin-bottom: 12px;
+    font-size: 14px;
+    line-height: 1.7;
+
+    color: #555555;
+
+    margin-bottom: 20px;
 }
+
+
+/* BOUTON A PROPOS */
 
 .btn-apropos {
-    background: #0751bd;
+    display: inline-block;
+
+    text-decoration: none;
+
+    background-color: #0759b5;
     color: white;
-    padding: 10px 17px;
+
+    padding: 11px 20px;
+
+    border-radius: 25px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    transition: 0.3s;
 }
 
-/* FOOTER */
-.footer {
-    min-height: 55px;
-    background: #052c70;
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 8px 25px;
-    gap: 15px;
+.btn-apropos:hover {
+    background-color: #063f80;
 }
 
-.footer-logo {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
 
-.footer-logo img {
-    width: 45px;
-    height: 38px;
-    object-fit: contain;
-}
+/* =================================
+   RESPONSIVE - TABLETTES
+================================= */
 
-.footer-logo h2 {
-    font-size: 17px;
-    margin: 0;
-}
+@media screen and (max-width: 900px) {
 
-.footer-logo p {
-    font-size: 10px;
-    margin: 0;
-}
-
-.footer-socials {
-    display: flex;
-    gap: 18px;
-}
-
-.footer-socials a {
-    color: white;
-    font-size: 19px;
-}
-
-.copyright {
-    font-size: 10px;
-}
-
-/* RESPONSIVE */
-@media (max-width: 700px) {
     .hero {
-        padding: 25px;
+        min-height: 320px;
     }
 
-    .hero h1 {
-        font-size: 27px;
+    .hero-contenu h1 {
+        font-size: 30px;
     }
 
     .avantages {
-        grid-template-columns: 1fr;
+        justify-content: flex-start;
     }
 
     .apropos {
-        grid-template-columns: 1fr;
+        gap: 25px;
     }
 
-    .footer {
-        flex-wrap: wrap;
-        justify-content: center;
-        text-align: center;
-    }
 }
 
 
+/* =================================
+   RESPONSIVE - TELEPHONES
+================================= */
+
+@media screen and (max-width: 600px) {
+
+    .hero {
+        min-height: 330px;
+
+        padding: 30px 20px;
+
+        background-position: center;
+    }
+
+    .hero-contenu {
+        max-width: 100%;
+    }
+
+    .hero-contenu h1 {
+        font-size: 27px;
+    }
+
+    .hero-contenu p {
+        font-size: 14px;
+    }
+
+    .hero-boutons {
+        gap: 10px;
+    }
+
+    .btn-principal,
+    .btn-secondaire {
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+    .avantages {
+        flex-direction: column;
+        align-items: flex-start;
+
+        padding: 25px 20px;
+    }
+
+    .apropos {
+        flex-direction: column;
+
+        padding: 30px 20px;
+    }
+
+    .apropos-image,
+    .apropos-contenu {
+        width: 100%;
+    }
+
+    .apropos-image img {
+        height: 220px;
+    }
+
+    .apropos-contenu h2 {
+        font-size: 23px;
+    }
+
+}
