@@ -10,7 +10,8 @@
     <link rel="stylesheet" href="../css/nav.css">
     <link rel="stylesheet" href="../css/acceuil.css">
     <link rel="stylesheet" href="../css/footer.css">
-    <link rel="stylesheet" href="../font/css/all.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="../css/clients.css">
 
 </head>
 <body>
@@ -85,5 +86,145 @@
 
 </nav>
 
+<!--Bannière Hero -->
+<section class="hero-banner">
+    <div class="hero-overlay">
+        <div class="container">
+            <h1>Nos Clients</h1>
+            <p>Une relation de confiance pour<br>réaliser vos projets.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contenu principal-->
+<main class="container main-content">
+    <div class="grid-layout">
+
+        <!-- Colonne Gauche : Formulaire d'ajout -->
+        <div class="card form-card">
+            <h2><i class="fa-solid fa-circle-plus text-blue"></i>Ajouter un client</h2>
+            <form action="#" method="POST">
+                <div class="input-group">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" placeholder="Nom complet" required>
+                </div>
+                <div class="input-group">
+                    <i class="fa-solid fa-phone"></i>
+                    <input type="tel" placeholder="Téléphone" required>
+                </div>
+                <div class="input-group">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <button type="submit" class="btn-submit">Enregistrer</button>
+            </form>
+        </div>
+        <!--Bannière Droite : Liste des clients -->
+        <div class="card table-card">
+            <h2>Liste des clients</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Nom</th>
+                            <th>Téléphone</th>
+                            <th>Email</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><strong>Ravao Hery</strong></td>
+                            <td>032 12 365 96</td>
+                            <td>ravao@email.mg</td>
+                            <td class="actions">
+                                <button class="btn-icon btn-edit" title="Modifier"><i class="fa-solid fa-pen"></i></button>
+                                <button class="btn-icon btn-delete" title="Supprimer"><i class="fa-solid fa-trash"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><strong>Andry Miora</strong></td>
+                            <td>033 52 456 54</td>
+                            <td>andry@email.mg</td>
+                            <td class="actions">
+                                <button class="btn-icon btn-edit" title="Modifier"><i class="fa-solid fa-pen"></i></button>
+                                <button class="btn-icon btn-delete" title="Supprimer"><i class="fa-solid fa-trash"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><strong>Lova Tiana</strong></td>
+                            <td>032 62 141 22</td>
+                            <td>lova@email.mg</td>
+                            <td class="actions">
+                                <button class="btn-icon btn-edit" title="Modifier"><i class="fa-solid fa-pen"></i></button>
+                                <button class="btn-icon btn-delete" title="Supprimer"><i class="fa-solid fa-trash"></i></button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</main>
+
 </body>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-contenu">
+
+        <div class="footer-colonne">
+            <h2>TeraPlus</h2>
+            <p>Terrains & Immobilier</p>
+            <p>
+                Votre partenaire de confiance pour trouver
+                le terrain idéal et réaliser vos projets.
+            </p>
+        </div>
+
+        <div class="footer-colonne">
+            <h3>Liens rapides</h3>
+            <a href="index.html">Accueil</a>
+            <a href="pages/terrains.html">Terrains</a>
+            <a href="pages/vente.html">Ventes</a>
+            <a href="pages/contact.html">Contact</a>
+        </div>
+
+        <div class="footer-colonne">
+            <h3>Contact</h3>
+            <p><i class="fa-solid fa-phone"></i> +261 00 00 000 00</p>
+            <p><i class="fa-solid fa-envelope"></i> contact@teraplus.mg</p>
+            <p><i class="fa-solid fa-location-dot"></i> Madagascar</p>
+        </div>
+
+        <div class="footer-colonne">
+            <h3>Suivez-nous</h3>
+
+            <div class="footer-social">
+                <a href="https://facebook.com/" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://instagram.com/" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://whatsapp.com/" aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="https://linkedin.com/" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bas">
+        <p>© 2026 TeraPlus - Tous droits réservés.</p>
+    </div>
+</footer>
+
 </html>
