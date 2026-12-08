@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="../css/acceuil.css">
     <link rel="stylesheet" href="../css/footer.css">
     <link rel="stylesheet" href="../font/css/all.css">
-
+    <link rel="stylesheet" href="../css/ventes.css">
 </head>
 <body>
 
@@ -49,7 +49,7 @@
         </li>
 
         <li>
-            <a href="client.html">
+            <a href="clients.html">
                 <i class="fas fa-user"></i>
                 Clients
             </a>
@@ -86,5 +86,148 @@
 
 </nav>
 
-</body>
+</body><!-- BANNIERE VENTE -->
+
+<section class="vente-banner">
+
+    <div class="banner-content">
+        <h1>Nos terrains à vendre</h1>
+
+        <p>
+            Trouvez le terrain idéal pour construire
+            votre avenir avec TeraPlus.
+        </p>
+
+        <a href="#liste-terrains" class="btn-decouvrir">
+            Découvrir nos offres
+        </a>
+    </div>
+
+</section>
+
+
+<!-- RECHERCHE -->
+
+<section class="recherche">
+
+    <h2>Rechercher un terrain</h2>
+
+    <div class="recherche-form">
+
+        <input type="text"
+        placeholder="Localisation du terrain">
+
+        <select>
+            <option value="">Toutes les superficies</option>
+            <option>Moins de 500 m²</option>
+            <option>500 à 1000 m²</option>
+            <option>Plus de 1000 m²</option>
+        </select>
+
+        <button type="button">Rechercher</button>
+
+    </div>
+
+</section>
+
+
+<!-- LISTE DES TERRAINS -->
+
+<section class="terrains-section" id="liste-terrains">
+
+    <div class="section-titre">
+        <h2>Terrains disponibles</h2>
+        <p>Découvrez nos terrains sélectionnés pour vous.</p>
+    </div>
+
+
+    <div class="terrains-grid">
+
+        <!-- TERRAIN 1 -->
+
+        <div class="terrain-card">
+
+            <img src="../images/terrain.jpg"
+            alt="Terrain A1">
+
+            <div class="terrain-info">
+
+                <span class="disponible">Disponible</span>
+
+                <h3>Terrain A1</h3>
+
+                <p>📍 Antananarivo</p>
+
+                <p>Superficie : 500 m²</p>
+
+                <h4>40 000 000 Ar</h4>
+
+                <a href="reservations.html" class="btn-acheter">
+                    Réserver
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- TERRAIN 2 -->
+
+        <div class="terrain-card">
+
+            <img src="../images/terrain.jpg"
+            alt="Terrain B2">
+
+            <div class="terrain-info">
+
+                <span class="disponible">Disponible</span>
+
+                <h3>Terrain B2</h3>
+
+                <p>📍 Ambohidratrimo</p>
+
+                <p>Superficie : 600 m²</p>
+
+                <h4>50 000 000 Ar</h4>
+
+                <a href="reservations.html" class="btn-acheter">
+                    Réserver
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- TERRAIN 3 -->
+
+        <div class="terrain-card">
+
+            <img src="../images/terrain.jpg"
+            alt="Terrain C3">
+
+            <div class="terrain-info">
+
+                <span class="disponible">Disponible</span>
+
+                <h3>Terrain C3</h3>
+
+                <p>📍 Ivato</p>
+
+                <p>Superficie : 450 m²</p>
+
+                <h4>35 000 000 Ar</h4>
+
+                <a href="reservations.html" class="btn-acheter">
+                    Réserver
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
 </html>

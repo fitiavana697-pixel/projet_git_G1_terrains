@@ -1,0 +1,383 @@
+/* STYLE GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #26364a;
+    background-color: #ffffff;
+}
+
+/* SECTION PRINCIPALE */
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+    background-image:
+        linear-gradient(
+            to right,
+            rgba(255,255,255,0.95),
+            rgba(255,255,255,0.75),
+            rgba(255,255,255,0.10)
+        ),
+        url("../images/terrain.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-contenu {
+    max-width: 550px;
+}
+
+.sous-titre {
+    color: #2474b9;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 43px;
+    color: #102d50;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #46566a;
+    margin-bottom: 25px;
+}
+
+.hero-boutons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-principal,
+.btn-secondaire {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-principal {
+    background-color: #2474b9;
+    color: white;
+}
+
+.btn-principal:hover {
+    background-color: #102d50;
+}
+
+.btn-secondaire {
+    border: 2px solid #2474b9;
+    color: #2474b9;
+}
+
+.btn-secondaire:hover {
+    background-color: #2474b9;
+    color: white;
+}
+
+
+/* AVANTAGES */
+.avantages {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 65px 8%;
+    background-color: #f5f8fc;
+}
+
+.avantage {
+    text-align: center;
+    padding: 25px 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.avantage i {
+    font-size: 32px;
+    color: #2474b9;
+    margin-bottom: 18px;
+}
+
+.avantage h3 {
+    color: #102d50;
+    margin-bottom: 12px;
+}
+
+.avantage p {
+    color: #66758a;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+
+/* A PROPOS */
+.apropos {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 75px 8%;
+}
+
+.apropos-image {
+    flex: 1;
+}
+
+.apropos-image img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.apropos-texte {
+    flex: 1;
+}
+
+.apropos-texte h2 {
+    font-size: 32px;
+    color: #102d50;
+    margin: 15px 0;
+}
+
+.apropos-texte p {
+    color: #66758a;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 400px;
+        padding: 35px 6%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .avantages {
+        grid-template-columns: 1fr;
+        padding: 40px 6%;
+    }
+
+    .apropos {
+        flex-direction: column;
+        padding: 45px 6%;
+    }
+
+    .apropos-texte h2 {
+        font-size: 27px;
+    }
+}
+Rédiger
+Écrire à Git
+
+/* STYLE GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #26364a;
+    background-color: #ffffff;
+}
+
+/* SECTION PRINCIPALE */
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+    background-image:
+        linear-gradient(
+            to right,
+            rgba(255,255,255,0.95),
+            rgba(255,255,255,0.75),
+            rgba(255,255,255,0.10)
+        ),
+        url("../images/terrain.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-contenu {
+    max-width: 550px;
+}
+
+.sous-titre {
+    color: #2474b9;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 43px;
+    color: #102d50;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #46566a;
+    margin-bottom: 25px;
+}
+
+.hero-boutons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-principal,
+.btn-secondaire {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-principal {
+    background-color: #2474b9;
+    color: white;
+}
+
+.btn-principal:hover {
+    background-color: #102d50;
+}
+
+.btn-secondaire {
+    border: 2px solid #2474b9;
+    color: #2474b9;
+}
+
+.btn-secondaire:hover {
+    background-color: #2474b9;
+    color: white;
+}
+
+
+/* AVANTAGES */
+.avantages {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 65px 8%;
+    background-color: #f5f8fc;
+}
+
+.avantage {
+    text-align: center;
+    padding: 25px 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.avantage i {
+    font-size: 32px;
+    color: #2474b9;
+    margin-bottom: 18px;
+}
+
+.avantage h3 {
+    color: #102d50;
+    margin-bottom: 12px;
+}
+
+.avantage p {
+    color: #66758a;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+
+/* A PROPOS */
+.apropos {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 75px 8%;
+}
+
+.apropos-image {
+    flex: 1;
+}
+
+.apropos-image img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.apropos-texte {
+    flex: 1;
+}
+
+.apropos-texte h2 {
+    font-size: 32px;
+    color: #102d50;
+    margin: 15px 0;
+}
+
+.apropos-texte p {
+    color: #66758a;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 400px;
+        padding: 35px 6%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .avantages {
+        grid-template-columns: 1fr;
+        padding: 40px 6%;
+    }
+
+    .apropos {
+        flex-direction: column;
+        padding: 45px 6%;
+    }
+
+    .apropos-texte h2 {
+        font-size: 27px;
+    }
+}
+
+
