@@ -1,0 +1,288 @@
+
+/* ==========================================
+   NAVBAR TERAPLUS
+   CSS commun à toutes les pages
+========================================== */
+
+/* RESET */
+.navbar,
+.navbar * {
+    box-sizing: border-box;
+}
+
+
+/* ==========================================
+   NAVBAR PRINCIPALE
+========================================== */
+
+.navbar {
+    width: 100%;
+    min-height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 10px 30px;
+
+    background-color: #ffffff;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+
+    position: relative;
+    z-index: 100;
+}
+
+
+/* ==========================================
+   LOGO
+========================================== */
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    text-decoration: none;
+
+    flex-shrink: 0;
+}
+
+.navbar .logo img {
+    width: 65px;
+    height: 55px;
+
+    object-fit: contain;
+}
+
+.navbar .logo-texte {
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar .logo-texte h2 {
+    font-size: 23px;
+    font-weight: bold;
+
+    color: #123d83;
+
+    margin: 0;
+}
+
+.navbar .logo-texte p {
+    font-size: 11px;
+
+    color: #123d83;
+
+    margin: 0;
+}
+
+
+/* ==========================================
+   MENU DE NAVIGATION
+========================================== */
+
+.navbar .nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+}
+
+.navbar .nav-links li {
+    list-style: none;
+}
+
+.navbar .nav-links li a {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 11px 14px;
+
+    text-decoration: none;
+
+    color: #123d83;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    border-radius: 25px;
+
+    transition: all 0.3s ease;
+}
+
+
+/* ICÔNES DU MENU */
+
+.navbar .nav-links li a i {
+    font-size: 14px;
+}
+
+
+/* EFFET AU SURVOL */
+
+.navbar .nav-links li a:hover {
+    background-color: #eaf1fb;
+
+    color: #0755bd;
+}
+
+
+/* PAGE ACTIVE */
+
+.navbar .nav-links li a.active {
+    background-color: #0755bd;
+
+    color: #ffffff;
+}
+
+
+/* ==========================================
+   BOUTON CONNEXION
+========================================== */
+
+.navbar .connexion {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 12px 18px;
+
+    background-color: #0755bd;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    border-radius: 25px;
+
+    transition: all 0.3s ease;
+
+    flex-shrink: 0;
+}
+
+
+/* ICÔNE CONNEXION */
+
+.navbar .connexion i {
+    font-size: 14px;
+}
+
+
+/* SURVOL CONNEXION */
+
+.navbar .connexion:hover {
+    background-color: #123d83;
+
+    transform: translateY(-2px);
+}
+
+
+/* ==========================================
+   RESPONSIVE TABLETTE
+========================================== */
+
+@media screen and (max-width: 1050px) {
+
+    .navbar {
+        padding: 10px 15px;
+    }
+
+    .navbar .logo img {
+        width: 55px;
+    }
+
+    .navbar .logo-texte h2 {
+        font-size: 20px;
+    }
+
+    .navbar .nav-links {
+        gap: 2px;
+    }
+
+    .navbar .nav-links li a {
+        padding: 10px 9px;
+        font-size: 12px;
+    }
+
+    .navbar .connexion {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+
+}
+
+
+/* ==========================================
+   RESPONSIVE TELEPHONE
+========================================== */
+
+@media screen and (max-width: 750px) {
+
+    .navbar {
+        flex-direction: column;
+
+        gap: 15px;
+
+        padding: 15px;
+    }
+
+    .navbar .logo {
+        justify-content: center;
+    }
+
+    .navbar .nav-links {
+        flex-wrap: wrap;
+
+        width: 100%;
+
+        gap: 5px;
+    }
+
+    .navbar .nav-links li a {
+        padding: 10px 12px;
+    }
+
+    .navbar .connexion {
+        margin-top: 5px;
+    }
+
+}
+
+
+/* ==========================================
+   PETITS TELEPHONES
+========================================== */
+
+@media screen and (max-width: 450px) {
+
+    .navbar .nav-links {
+        display: grid;
+
+        grid-template-columns: repeat(2, 1fr);
+
+        width: 100%;
+    }
+
+    .navbar .nav-links li a {
+        width: 100%;
+    }
+
+}
