@@ -10,137 +10,260 @@
     <link rel="stylesheet" href="css/nav.css">
     <link rel="stylesheet" href="css/acceuil.css">
     <link rel="stylesheet" href="css/footer.css">
-    <link rel="stylesheet" href="font/css/all.css">
 
+    <!-- Icônes Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
+
 <body>
 
-<!-- NAVBAR -->
-<nav class="navbar">
+    <!-- NAVBAR -->
+    <nav class="navbar">
 
-    <!-- LOGO -->
-    <a href="index.html" class="logo">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Logo TeraPlus">
 
-        <img src="images/logo.png" alt="Logo TeraPlus">
+            <div class="logo-texte">
+                <h2>TeraPlus</h2>
+                <p>Terrains & Immobilier</p>
+            </div>
+        </a>
 
-        <div class="logo-texte">
-            <h2>TeraPlus</h2>
-            <p>Terrains & Immobilier</p>
-        </div>
+        <!-- MENU -->
+        <ul class="nav-links">
 
-    </a>
+            <li>
+                <a href="index.html" class="active">
+                    <i class="fas fa-house"></i>
+                    Accueil
+                </a>
+            </li>
 
-    <!-- MENU DE NAVIGATION -->
-    <ul class="nav-links">
+            <li>
+                <a href="pages/terrains.html">
+                    <i class="fas fa-map"></i>
+                    Terrains
+                </a>
+            </li>
 
-        <li>
-            <a href="index.html" class="active">
-                <i class="fas fa-house"></i>
-                Accueil
-            </a>
-        </li>
+            <li>
+                <a href="pages/clients.html">
+                    <i class="fas fa-user"></i>
+                    Clients
+                </a>
+            </li>
 
-        <li>
-            <a href="pages/terrains.html">
-                <i class="fas fa-map"></i>
-                Terrains
-            </a>
-        </li>
+            <li>
+                <a href="pages/reservations.html">
+                    <i class="fas fa-calendar-check"></i>
+                    Réservations
+                </a>
+            </li>
 
-        <li>
-            <a href="pages/clients.html">
-                <i class="fas fa-user"></i>
-                Clients
-            </a>
-        </li>
+            <li>
+                <a href="pages/contact.html">
+                    <i class="fas fa-envelope"></i>
+                    Contact
+                </a>
+            </li>
 
-        <li>
-            <a href="pages/reservations.html">
-                <i class="fas fa-calendar-check"></i>
-                Réservations
-            </a>
-        </li>
+            <li>
+                <a href="pages/ventes.html">
+                    <i class="fas fa-house"></i>
+                    Ventes
+                </a>
+            </li>
 
-        <li>
-            <a href="pages/contact.html">
-                <i class="fas fa-envelope"></i>
-                Contact
-            </a>
-        </li>
+        </ul>
 
-        <li>
-            <a href="pages/ventes.html">
-                <i class="fas fa-house"></i>
-                Ventes
-            </a>
-        </li>
+        <!-- CONNEXION -->
+        <a href="#" class="connexion">
+            <i class="fas fa-user"></i>
+            Connexion
+        </a>
 
-    </ul>
-
-    <!-- BOUTON CONNEXION -->
-    <a href="#" class="connexion">
-        <i class="fas fa-user"></i>
-        Connexion
-    </a>
-
-</nav>
+    </nav>
 
 
-<!-- FOOTER -->
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+
+        <!-- SECTION ACCUEIL -->
+        <section class="hero">
+
+            <div class="hero-contenu">
+
+                <h1>
+                    Trouvez votre terrain idéal
+                    dès aujourd’hui
+                </h1>
+
+                <p>
+                    Investissez dans un avenir meilleur avec TeraPlus,
+                    votre partenaire immobilier de confiance.
+                </p>
+
+                <div class="hero-boutons">
+
+                    <a href="pages/terrains.html" class="btn-principal">
+                        Découvrir nos terrains
+                    </a>
+
+                    <a href="#apropos" class="btn-secondaire">
+                        En savoir plus
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION AVANTAGES -->
+        <section class="avantages">
+
+            <div class="avantage">
+                <i class="fas fa-shield-halved"></i>
+
+                <div>
+                    <h3>Sécurité garantie</h3>
+                    <p>Des terrains vérifiés et sécurisés.</p>
+                </div>
+            </div>
+
+
+            <div class="avantage">
+                <i class="fas fa-location-dot"></i>
+
+                <div>
+                    <h3>Emplacements privilégiés</h3>
+                    <p>Des terrains bien situés pour vos projets.</p>
+                </div>
+            </div>
+
+
+            <div class="avantage">
+                <i class="fas fa-handshake"></i>
+
+                <div>
+                    <h3>Accompagnement</h3>
+                    <p>Nous vous accompagnons à chaque étape.</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- SECTION A PROPOS -->
+        <section class="apropos" id="apropos">
+
+            <div class="apropos-image">
+                <img src="images/terrain.jpg" alt="Terrain proposé par TeraPlus">
+            </div>
+
+            <div class="apropos-contenu">
+
+                <h2>À propos de TeraPlus</h2>
+
+                <p>
+                    TeraPlus est votre partenaire dans la recherche
+                    et l'acquisition de terrains.
+                    Notre objectif est de vous aider à trouver
+                    l'emplacement idéal pour réaliser vos projets
+                    immobiliers en toute confiance.
+                </p>
+
+                <a href="pages/terrains.html" class="btn-apropos">
+                    Découvrir nos terrains
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
     <footer class="footer">
+
         <div class="footer-contenu">
 
             <div class="footer-colonne">
                 <h2>TeraPlus</h2>
                 <p>Terrains & Immobilier</p>
+
                 <p>
                     Votre partenaire de confiance pour trouver
                     le terrain idéal et réaliser vos projets.
                 </p>
             </div>
 
+
             <div class="footer-colonne">
                 <h3>Liens rapides</h3>
+
                 <a href="index.html">Accueil</a>
                 <a href="pages/terrains.html">Terrains</a>
-                <a href="pages/vente.html">Ventes</a>
+                <a href="pages/ventes.html">Ventes</a>
                 <a href="pages/contact.html">Contact</a>
             </div>
 
+
             <div class="footer-colonne">
                 <h3>Contact</h3>
-                <p><i class="fa-solid fa-phone"></i> +261 00 00 000 00</p>
-                <p><i class="fa-solid fa-envelope"></i> contact@teraplus.mg</p>
-                <p><i class="fa-solid fa-location-dot"></i> Madagascar</p>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +261 00 00 000 00
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    contact@teraplus.mg
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Madagascar
+                </p>
             </div>
+
 
             <div class="footer-colonne">
                 <h3>Suivez-nous</h3>
 
                 <div class="footer-social">
+
                     <a href="https://facebook.com/" aria-label="Facebook">
                         <i class="fa-brands fa-facebook-f"></i>
                     </a>
+
                     <a href="https://instagram.com/" aria-label="Instagram">
                         <i class="fa-brands fa-instagram"></i>
                     </a>
+
                     <a href="https://whatsapp.com/" aria-label="WhatsApp">
                         <i class="fa-brands fa-whatsapp"></i>
                     </a>
+
                     <a href="https://linkedin.com/" aria-label="LinkedIn">
                         <i class="fa-brands fa-linkedin-in"></i>
                     </a>
+
                 </div>
             </div>
 
         </div>
 
+
         <div class="footer-bas">
             <p>© 2026 TeraPlus - Tous droits réservés.</p>
         </div>
+
     </footer>
-Facebook - Se connecter ou s’inscrire
+
 </body>
-
-
 </html>
