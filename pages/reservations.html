@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TeraPlus - Réservations</title>
+
+    <!-- Fichiers CSS -->
+    <link rel="stylesheet" href="../css/nav.css">
+    <link rel="stylesheet" href="../css/acceuil.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/reservations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <!-- LOGO -->
+    <a href="../index.html" class="logo">
+
+        <img src="../images/logo.png" alt="Logo TeraPlus">
+
+        <div class="logo-texte">
+            <h2>TeraPlus</h2>
+            <p>Terrains & Immobilier</p>
+        </div>
+
+    </a>
+
+    <!-- MENU DE NAVIGATION -->
+    <ul class="nav-links">
+
+        <li>
+            <a href="../index.html">
+                <i class="fas fa-house"></i>
+                Accueil
+            </a>
+        </li>
+
+        <li>
+            <a href="terrains.html">
+                <i class="fas fa-map"></i>
+                Terrains
+            </a>
+        </li>
+
+        <li>
+            <a href="clients.html">
+                <i class="fas fa-user"></i>
+                Clients
+            </a>
+        </li>
+
+        <li>
+            <a href="reservation.html" class="active">
+                <i class="fas fa-calendar-check"></i>
+                Réservations
+            </a>
+        </li>
+
+        <li>
+            <a href="contact.html">
+                <i class="fas fa-envelope"></i>
+                Contact
+            </a>
+        </li>
+
+        <li>
+            <a href="ventes.html">
+                <i class="fas fa-house"></i>
+                Ventes
+            </a>
+        </li>
+
+    </ul>
+
+    <!-- BOUTON CONNEXION -->
+    <a href="#" class="connexion">
+
+        <i class="fas fa-user"></i>
+        Connexion
+
+    </a>
+
+</nav>
+<!-- Bannière d'en-tête -->
+    <section class="hero-reservations">
+        <div class="hero-content">
+            <h1>Mes Réservations</h1>
+            <p>Suivez vos réservations en un seul endroit.</p>
+        </div>
+       
+    </section>
+
+    <!-- Tableau des réservations -->
+    <main class="container-reservations">
+        <div class="table-card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Terrain</th>
+                        <th>Client</th>
+                        <th>Date</th>
+                        <th>Statut</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td><strong>Terrain A1</strong></td>
+                        <td>Rakoto Hery</td>
+                        <td>15/12/2026</td>
+                        <td><span class="badge confirmee">Confirmée</span></td>
+                        <td class="actions">
+                            <button class="btn-edit" title="Modifier"><i class="fa-solid fa-pen-to-square"></i></button>
+                            <button class="btn-delete" title="Supprimer"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td><strong>Terrain B2</strong></td>
+                        <td>Andry Miara</td>
+                        <td>20/12/2026</td>
+                        <td><span class="badge attente">En attente</span></td>
+                        <td class="actions">
+                            <button class="btn-edit" title="Modifier"><i class="fa-solid fa-pen-to-square"></i></button>
+                            <button class="btn-delete" title="Supprimer"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td><strong>Terrain C3</strong></td>
+                        <td>Lova Tiana</td>
+                        <td>22/12/2026</td>
+                        <td><span class="badge encours">En cours</span></td>
+                        <td class="actions">
+                            <button class="btn-edit" title="Modifier"><i class="fa-solid fa-pen-to-square"></i></button>
+                            <button class="btn-delete" title="Supprimer"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+
+
+
+</body>
+<!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-contenu">
+
+            <div class="footer-colonne">
+                <h2>TeraPlus</h2>
+                <p>Terrains & Immobilier</p>
+                <p>
+                    Votre partenaire de confiance pour trouver
+                    le terrain idéal et réaliser vos projets.
+                </p>
+            </div>
+
+            <div class="footer-colonne">
+                <h3>Liens rapides</h3>
+                <a href="index.html">Accueil</a>
+                <a href="pages/terrains.html">Terrains</a>
+                <a href="pages/vente.html">Ventes</a>
+                <a href="pages/contact.html">Contact</a>
+            </div>
+
+            <div class="footer-colonne">
+                <h3>Contact</h3>
+                <p><i class="fa-solid fa-phone"></i> +261 00 00 000 00</p>
+                <p><i class="fa-solid fa-envelope"></i> contact@teraplus.mg</p>
+                <p><i class="fa-solid fa-location-dot"></i> Madagascar</p>
+            </div>
+
+            <div class="footer-colonne">
+                <h3>Suivez-nous</h3>
+
+                <div class="footer-social">
+                    <a href="https://facebook.com/" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://instagram.com/" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://whatsapp.com/" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="https://linkedin.com/" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bas">
+            <p>© 2026 TeraPlus - Tous droits réservés.</p>
+        </div>
+    </footer>
+Facebook - Se connecter ou s’inscrire
+</body>
+</html>
+
+
