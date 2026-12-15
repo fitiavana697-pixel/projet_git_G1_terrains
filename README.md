@@ -1,11 +1,11 @@
 # projet_git_G1_terrains
-# 🏡 Projet Git G1 — Plateforme de Vente et Réservation de Terrains
+# Projet Git G1 - Plateforme de Vente et Réservation de Terrains
 
 Application web statique permettant de consulter, réserver et acheter des terrains en ligne. Ce projet a été réalisé de manière collaborative par le **Groupe 1** dans le cadre de notre apprentissage de Git et GitHub.
 
 ---
 
-## ✨ Fonctionnalités principales
+## Fonctionnalités principales
 * **Page d'accueil (`index.html`) :** Présentation générale de l'agence et mise en avant des offres de terrains.
 * **Catalogue et Ventes (`pages/`) :** Consultation détaillée des terrains disponibles à l'achat (superficie, localisation, tarifs).
 * **Réservations (`pages/`) :** Formulaire et espace dédié à la réservation de visites ou d'options sur un terrain.
@@ -13,15 +13,15 @@ Application web statique permettant de consulter, réserver et acheter des terra
 
 ---
 
-## 🛠️ Technologies utilisées
-* **HTML5** : Structure sémantique des pages web.
-* **CSS3** : Mise en page responsive, grilles et design personnalisé (`css/`).
+## Technologies utilisées
+* **HTML** : Structure sémantique des pages web.
+* **CSS** : Mise en page responsive, grilles et design personnalisé (`css/`).
 * **Git & GitHub** : Gestion de versions, travail par branches (`feature/...`), Pull Requests et résolution de conflits.
 * **XAMPP / Navigateur web** : Environnement de test local.
 
 ---
 
-## 📂 Structure du projet
+## Structure du projet
 ```text
 projet_git_G1_terrains/
 ├── css/              # Feuilles de style CSS
@@ -35,7 +35,7 @@ projet_git_G1_terrains/
 
 ---
 
-## 🚀 Installation et lancement en local
+## Installation et lancement en local
 
 1. **Cloner le dépôt sur votre machine :**
    ```bash
@@ -51,7 +51,7 @@ projet_git_G1_terrains/
 
 ---
 
-## 👥 Membres du Groupe 1
+## Membres du Groupe 1
 * **[@fitiavana697-pixel](https://github.com)** — [Rôle / Pages développées, ex. : Accueil & Terrains]
 * **[@nirinafyh88-ops](https://github.com)** — [Rôle / Pages développées, ex. : Documentation des conflits , Réservations & Ventes]
 * **[@Noiya1111](https://github.com)** — [Rôle / Pages développées, ex. : Développement de la page clients et contact]
